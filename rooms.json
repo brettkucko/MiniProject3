@@ -1,0 +1,23 @@
+[
+  {
+    "id": "eng-a",
+    "name": "Engineering Room A",
+    "seats": 3,
+    "quiet": true,
+    "available": [["14:00", "15:00"]]
+  },
+  {
+    "id": "lib-b",
+    "name": "Library Room B",
+    "seats": 4,
+    "quiet": true,
+    "available": [["16:00", "17:00"]]
+  },
+  {
+    "id": "commons",
+    "name": "Student Commons",
+    "seats": 8,
+    "quiet": false,
+    "available": [["14:00", "17:00"]]
+  }
+]
